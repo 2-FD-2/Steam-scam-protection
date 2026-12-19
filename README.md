@@ -1,4 +1,4 @@
-Link to a Steam guide: <fill>
+Link to a Steam guide: https://steamcommunity.com/sharedfiles/filedetails/?id=3858852684
 
 Folders:
 Steam-scam-protection/etc/ - This is the contains of the project for the "C:\Windows\System32\drivers\etc" directory
